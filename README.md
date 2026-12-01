@@ -21,7 +21,7 @@
 | Worker/headless AI generation | 64.0h | 392.7h | 887.3h | 3167.7h |
 | Additive observed work | 87.1h | 543.8h | 1,229.5h | 5,042.7h |
 | Interactive sessions | 13 | 58 | 92 | 394 |
-| Worker sessions | 365 | 1,764 | 4,607 | 20,788 |
+| Worker sessions | 375 | 1,774 | 4,617 | 20,798 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Input sampling began 2026-11-04 (26.3 of 28 days sampled); earlier days are not counted. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
 
@@ -35,21 +35,21 @@ _AI session 365-day totals cover 252 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 142,659 | 296K | 48.1M | 19,454.9M | 710.3M | 96.5% | 3,822 | 923.9h |
+| claude-sonnet-5-5 | 142,950 | 297K | 48.2M | 19,502.1M | 711.2M | 96.5% | 3,824 | 925.8h |
 | claude-opus-5-5 | 15,617 | 32K | 5.1M | 2,236.8M | 74.9M | 96.8% | 194 | 134.1h |
 | claude-haiku-4-5 | 3,349 | 17K | 2.4M | 336.0M | 30.1M | 91.8% | 2 | 20.9h |
-| claude-haiku-5-5 | 954 | 3K | 227K | 45.6M | 46.0M | 49.8% | 488 | 89.6h |
+| claude-haiku-5-5 | 958 | 3K | 228K | 45.7M | 46.1M | 49.8% | 492 | 89.6h |
 | gpt-6.1-sol | 8 | 0 | 0 | 0 | 0 | 0.0% | 8 | 0.0h |
 | gpt-6-luna | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **162,588** | **350K** | **56.0M** | **22,073.5M** | **861.4M** | **96.2%** | **4,463** | **1,168.5h** |
+| **Total** | **162,883** | **350K** | **56.1M** | **22,120.8M** | **862.3M** | **96.2%** | **4,469** | **1,170.5h** |
 
-_22,991.3M total tokens processed. 96.2% cache hit rate._
+_23,039.6M total tokens processed. 96.2% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 236,456 | 495K | 83.0M | 31,451.1M | 1,395.2M | 95.8% | 6,584 | 1,389.2h |
+| claude-sonnet-5-5 | 236,848 | 496K | 83.1M | 31,508.7M | 1,396.5M | 95.8% | 6,590 | 1,391.6h |
 | gpt-5.5 | 153,150 | 723.4M | 28.7M | 12,312.2M | 0 | 94.5% | 4,722 | 1,254.7h |
 | claude-opus-4-6 | 81,888 | 259.0M | 26.4M | 7,484.0M | 479.1M | 91.0% | 2,397 | 384.7h |
 | claude-sonnet-4-6 | 71,445 | 148.9M | 22.0M | 6,185.6M | 137.2M | 95.6% | 1,290 | 277.0h |
@@ -63,16 +63,16 @@ _22,991.3M total tokens processed. 96.2% cache hit rate._
 | claude-opus-4-7 | 3,029 | 4K | 1.4M | 435.5M | 25.9M | 94.4% | 24 | 16.5h |
 | gpt-5.6-luna | 2,488 | 26.6M | 312K | 107.1M | 0 | 80.1% | 1,526 | 7.4h |
 | gpt-5.4-mini | 1,451 | 6.0M | 181K | 77.4M | 0 | 92.7% | 276 | 5.3h |
-| claude-haiku-5-5 | 956 | 3K | 228K | 45.6M | 46.1M | 49.7% | 490 | 89.6h |
+| claude-haiku-5-5 | 960 | 3K | 228K | 45.7M | 46.1M | 49.8% | 494 | 89.7h |
 | big-pickle | 88 | 157K | 15K | 4.5M | 344K | 90.1% | 4 | 0.1h |
 | claude-sonnet-4 | 87 | 158 | 26K | 6.7M | 177K | 97.4% | 2 | 0.2h |
 | gpt-6-luna | 43 | 374K | 5K | 0 | 0 | 0.0% | 29 | 0.1h |
 | gpt-6.1-sol | 39 | 0 | 0 | 0 | 0 | 0.0% | 39 | 0.0h |
 | gemini-3.1-pro | 27 | 0 | 0 | 0 | 0 | 0.0% | 27 | 0.0h |
 | claude-sonnet-4-5 | 17 | 70 | 4K | 1.7M | 413K | 80.6% | 3 | 0.0h |
-| **Total** | **659,979** | **1,457.9M** | **193.1M** | **69,762.2M** | **2,378.1M** | **94.8%** | **20,770** | **4,154.5h** |
+| **Total** | **660,375** | **1,457.9M** | **193.3M** | **69,819.9M** | **2,379.4M** | **94.8%** | **20,780** | **4,156.9h** |
 
-_73,791.6M total tokens processed. 94.8% cache hit rate._
+_73,850.6M total tokens processed. 94.8% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -102,7 +102,7 @@ _73,791.6M total tokens processed. 94.8% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-01 21:05 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-01 22:04 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
