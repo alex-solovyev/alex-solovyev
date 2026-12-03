@@ -35,21 +35,21 @@ _AI session 365-day totals cover 254 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 149,951 | 311K | 50.3M | 20,558.9M | 731.7M | 96.6% | 3,950 | 1,001.9h |
+| claude-sonnet-5-5 | 150,105 | 311K | 50.3M | 20,585.0M | 731.1M | 96.6% | 3,947 | 1,006.8h |
 | claude-opus-5-5 | 14,557 | 30K | 4.8M | 2,081.0M | 71.0M | 96.7% | 188 | 128.0h |
 | claude-haiku-4-5 | 2,967 | 15K | 2.2M | 306.0M | 24.9M | 92.5% | 1 | 20.2h |
 | claude-haiku-5-5 | 1,068 | 3K | 276K | 53.1M | 53.2M | 50.0% | 520 | 109.5h |
 | gpt-6.1-sol | 8 | 0 | 0 | 0 | 0 | 0.0% | 8 | 0.0h |
 | gpt-6-luna | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **168,552** | **361K** | **57.7M** | **22,999.2M** | **880.9M** | **96.3%** | **4,616** | **1,259.6h** |
+| **Total** | **168,706** | **361K** | **57.7M** | **23,025.2M** | **880.3M** | **96.3%** | **4,613** | **1,264.5h** |
 
-_23,938.2M total tokens processed. 96.3% cache hit rate._
+_23,963.7M total tokens processed. 96.3% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 247,095 | 517K | 86.4M | 32,962.6M | 1,438.7M | 95.8% | 6,841 | 1,481.3h |
+| claude-sonnet-5-5 | 247,318 | 518K | 86.5M | 32,998.2M | 1,439.2M | 95.8% | 6,841 | 1,487.1h |
 | gpt-5.5 | 153,150 | 723.4M | 28.7M | 12,312.2M | 0 | 94.5% | 4,722 | 1,254.7h |
 | claude-opus-4-6 | 81,888 | 259.0M | 26.4M | 7,484.0M | 479.1M | 91.0% | 2,397 | 384.7h |
 | claude-sonnet-4-6 | 71,445 | 148.9M | 22.0M | 6,185.6M | 137.2M | 95.6% | 1,290 | 277.0h |
@@ -70,9 +70,9 @@ _23,938.2M total tokens processed. 96.3% cache hit rate._
 | gpt-6.1-sol | 39 | 0 | 0 | 0 | 0 | 0.0% | 39 | 0.0h |
 | gemini-3.1-pro | 27 | 0 | 0 | 0 | 0 | 0.0% | 27 | 0.0h |
 | claude-sonnet-4-5 | 17 | 70 | 4K | 1.7M | 413K | 80.6% | 3 | 0.0h |
-| **Total** | **670,748** | **1,458.0M** | **196.6M** | **71,282.1M** | **2,428.9M** | **94.8%** | **21,059** | **4,266.5h** |
+| **Total** | **670,971** | **1,458.0M** | **196.7M** | **71,317.7M** | **2,429.3M** | **94.8%** | **21,059** | **4,272.3h** |
 
-_75,365.7M total tokens processed. 94.8% cache hit rate._
+_75,401.8M total tokens processed. 94.8% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -102,7 +102,7 @@ _75,365.7M total tokens processed. 94.8% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-03 07:05 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-03 08:05 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
