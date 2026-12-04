@@ -21,7 +21,7 @@
 | Worker/headless AI generation | 59.6h | 330.2h | 995.5h | 3338.2h |
 | Additive observed work | 82.5h | 508.8h | 1,360.6h | 5,280.1h |
 | Interactive sessions | 12 | 52 | 104 | 411 |
-| Worker sessions | 212 | 1,296 | 4,541 | 21,199 |
+| Worker sessions | 239 | 1,323 | 4,568 | 21,226 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
 
@@ -35,21 +35,21 @@ _AI session 365-day totals cover 255 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 153,295 | 318K | 51.2M | 21,074.7M | 739.6M | 96.6% | 4,014 | 1,031.2h |
+| claude-sonnet-5-5 | 154,362 | 320K | 51.5M | 21,229.0M | 743.7M | 96.6% | 4,036 | 1,039.0h |
 | claude-opus-5-5 | 13,931 | 29K | 4.5M | 1,975.3M | 67.5M | 96.7% | 183 | 123.3h |
 | claude-haiku-4-5 | 2,967 | 15K | 2.2M | 306.0M | 24.9M | 92.5% | 1 | 20.2h |
-| claude-haiku-5-5 | 1,078 | 3K | 278K | 53.2M | 53.7M | 49.8% | 528 | 131.3h |
+| claude-haiku-5-5 | 1,079 | 3K | 278K | 53.2M | 53.8M | 49.7% | 529 | 131.3h |
 | gpt-6.1-sol | 7 | 0 | 0 | 0 | 0 | 0.0% | 7 | 0.0h |
 | gpt-6-luna | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **171,279** | **366K** | **58.3M** | **23,409.3M** | **885.8M** | **96.4%** | **4,684** | **1,305.9h** |
+| **Total** | **172,347** | **369K** | **58.6M** | **23,563.6M** | **890.0M** | **96.4%** | **4,707** | **1,313.7h** |
 
-_24,353.9M total tokens processed. 96.4% cache hit rate._
+_24,512.7M total tokens processed. 96.4% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 251,879 | 527K | 87.8M | 33,641.6M | 1,457.8M | 95.8% | 6,968 | 1,521.8h |
+| claude-sonnet-5-5 | 252,965 | 529K | 88.2M | 33,796.9M | 1,462.3M | 95.9% | 6,994 | 1,529.6h |
 | gpt-5.5 | 153,150 | 723.4M | 28.7M | 12,312.2M | 0 | 94.5% | 4,722 | 1,254.7h |
 | claude-opus-4-6 | 81,888 | 259.0M | 26.4M | 7,484.0M | 479.1M | 91.0% | 2,397 | 384.7h |
 | claude-sonnet-4-6 | 71,445 | 148.9M | 22.0M | 6,185.6M | 137.2M | 95.6% | 1,290 | 277.0h |
@@ -63,16 +63,16 @@ _24,353.9M total tokens processed. 96.4% cache hit rate._
 | claude-opus-4-7 | 3,029 | 4K | 1.4M | 435.5M | 25.9M | 94.4% | 24 | 16.5h |
 | gpt-5.6-luna | 2,488 | 26.6M | 312K | 107.1M | 0 | 80.1% | 1,526 | 7.4h |
 | gpt-5.4-mini | 1,451 | 6.0M | 181K | 77.4M | 0 | 92.7% | 276 | 5.3h |
-| claude-haiku-5-5 | 1,080 | 3K | 279K | 53.2M | 53.8M | 49.7% | 530 | 131.3h |
+| claude-haiku-5-5 | 1,081 | 3K | 279K | 53.2M | 53.8M | 49.7% | 531 | 131.3h |
 | big-pickle | 88 | 157K | 15K | 4.5M | 344K | 90.1% | 4 | 0.1h |
 | claude-sonnet-4 | 87 | 158 | 26K | 6.7M | 177K | 97.4% | 2 | 0.2h |
 | gpt-6-luna | 43 | 374K | 5K | 0 | 0 | 0.0% | 29 | 0.1h |
 | gpt-6.1-sol | 39 | 0 | 0 | 0 | 0 | 0.0% | 39 | 0.0h |
 | gemini-3.1-pro | 27 | 0 | 0 | 0 | 0 | 0.0% | 27 | 0.0h |
 | claude-sonnet-4-5 | 17 | 70 | 4K | 1.7M | 413K | 80.6% | 3 | 0.0h |
-| **Total** | **675,761** | **1,458.0M** | **198.1M** | **71,984.7M** | **2,450.1M** | **94.9%** | **21,197** | **4,329.6h** |
+| **Total** | **676,848** | **1,458.0M** | **198.4M** | **72,140.0M** | **2,454.5M** | **94.9%** | **21,224** | **4,337.4h** |
 
-_76,091.0M total tokens processed. 94.9% cache hit rate._
+_76,251.1M total tokens processed. 94.9% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -102,7 +102,7 @@ _76,091.0M total tokens processed. 94.9% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-03 23:06 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-04 01:06 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
