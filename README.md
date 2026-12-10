@@ -21,7 +21,7 @@
 | Worker/headless AI generation | 53.8h | 293.0h | 1829.2h | 2299.5h |
 | Additive observed work | 58.8h | 350.8h | 2,059.7h | 2,927.2h |
 | Interactive sessions | 13 | 275 | 457 | 892 |
-| Worker sessions | 258 | 1,621 | 8,287 | 12,499 |
+| Worker sessions | 266 | 1,629 | 8,295 | 12,507 |
 
 _Input activity from linux-input-activity; collection status: unavailable (no-input-activity-samples)._
 
@@ -35,28 +35,28 @@ _AI session 365-day totals cover 64 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 333,003 | 687K | 101.6M | 44,775.3M | 1,485.1M | 96.8% | 7,795 | 1,840.9h |
-| claude-opus-5-5 | 12,375 | 25K | 4.2M | 1,712.0M | 46.8M | 97.3% | 168 | 64.5h |
+| claude-sonnet-5-5 | 333,065 | 687K | 101.6M | 44,787.1M | 1,485.5M | 96.8% | 7,794 | 1,841.2h |
+| claude-opus-5-5 | 12,436 | 25K | 4.2M | 1,718.2M | 47.1M | 97.3% | 171 | 64.7h |
 | claude-opus-5 | 5,638 | 11K | 2.5M | 731.0M | 32.9M | 95.7% | 332 | 50.7h |
-| claude-haiku-5-5 | 2,155 | 8K | 8.0M | 13.2M | 102.5M | 11.5% | 1,969 | 29.3h |
+| claude-haiku-5-5 | 2,158 | 8K | 8.0M | 13.3M | 102.6M | 11.5% | 1,972 | 29.3h |
 | mock-a | 8 | 80 | 40 | 0 | 0 | 0.0% | 5 | 0.0h |
 | mock-b | 2 | 20 | 10 | 0 | 0 | 0.0% | 2 | 0.0h |
 | claude-fable-5-2 | 1 | 4 | 1K | 0 | 32K | 0.0% | 1 | 0.0h |
-| **Total** | **353,182** | **732K** | **116.5M** | **47,231.6M** | **1,667.6M** | **96.6%** | **9,001** | **1,985.5h** |
+| **Total** | **353,308** | **732K** | **116.5M** | **47,249.7M** | **1,668.3M** | **96.6%** | **9,005** | **1,986.0h** |
 
-_49,016.5M total tokens processed. 96.6% cache hit rate._
+_49,035.4M total tokens processed. 96.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 338,188 | 698K | 103.3M | 45,251.5M | 1,508.2M | 96.8% | 8,050 | 1,855.8h |
+| claude-sonnet-5-5 | 338,283 | 698K | 103.3M | 45,264.6M | 1,508.7M | 96.8% | 8,053 | 1,856.1h |
 | gpt-6.1-sol | 141,165 | 377.2M | 28.5M | 14,038.3M | 0 | 97.4% | 3,284 | 522.3h |
 | gpt-6-astra | 17,686 | 25.6M | 2.7M | 2,441.4M | 0 | 99.0% | 19 | 102.5h |
-| claude-opus-5-5 | 15,314 | 31K | 5.2M | 2,070.8M | 56.6M | 97.3% | 242 | 73.4h |
+| claude-opus-5-5 | 15,375 | 31K | 5.2M | 2,077.0M | 56.9M | 97.3% | 245 | 73.6h |
 | claude-opus-5 | 6,724 | 13K | 2.8M | 869.5M | 39.0M | 95.7% | 340 | 69.9h |
 | gpt-6-luna | 2,745 | 47.3M | 2.0M | 162.5M | 0 | 77.5% | 563 | 7.3h |
-| claude-haiku-5-5 | 2,233 | 8K | 8.2M | 14.0M | 105.0M | 11.8% | 2,041 | 29.8h |
+| claude-haiku-5-5 | 2,236 | 8K | 8.2M | 14.1M | 105.1M | 11.8% | 2,044 | 29.8h |
 | gpt-6-sol | 389 | 512K | 46K | 55.8M | 0 | 99.1% | 1 | 2.4h |
 | claude-sonnet-5 | 30 | 58 | 6K | 1.9M | 170K | 92.0% | 2 | 0.1h |
 | claude-fable-5 | 21 | 42 | 4K | 1.1M | 66K | 94.5% | 1 | 0.1h |
@@ -64,9 +64,9 @@ _49,016.5M total tokens processed. 96.6% cache hit rate._
 | mock-b | 2 | 20 | 10 | 0 | 0 | 0.0% | 2 | 0.0h |
 | claude-fable-5-1 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | claude-fable-5-2 | 1 | 4 | 1K | 0 | 32K | 0.0% | 1 | 0.0h |
-| **Total** | **524,507** | **451.4M** | **153.0M** | **64,907.3M** | **1,709.3M** | **96.8%** | **13,137** | **2,663.7h** |
+| **Total** | **524,666** | **451.4M** | **153.0M** | **64,926.7M** | **1,710.2M** | **96.8%** | **13,145** | **2,664.2h** |
 
-_67,221.1M total tokens processed. 96.8% cache hit rate._
+_67,241.4M total tokens processed. 96.8% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -96,7 +96,7 @@ _67,221.1M total tokens processed. 96.8% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-10 08:43 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-10 09:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
